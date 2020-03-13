@@ -1,6 +1,6 @@
 Welcome to the az103 wiki!
 
-# 1. Skills Measured Manage Azure subscriptions and resources (15-20%)
+# 1. Manage Azure subscriptions and resources (15-20%)
 ## Manage Azure subscriptions 
 May include but not limited to: 
 
