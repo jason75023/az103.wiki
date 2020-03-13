@@ -3,42 +3,43 @@ Welcome to the az103 wiki!
 # 1. Skills Measured Manage Azure subscriptions and resources (15-20%)
 ## Manage Azure subscriptions 
 May include but not limited to: 
-• assign administrator permissions 
-• configure cost center quotas and tagging 
-• configure policies at Azure subscription level 
-• implement Management Groups 
+
+* • assign administrator permissions 
+* • configure cost center quotas and tagging 
+* • configure policies at Azure subscription level 
+* • implement Management Groups 
 
 ## Analyze resource utilization and consumption 
 May include but not limited to: 
-• configure diagnostic settings on resources 
-• create baseline for resources
-• create and test alerts 
-• analyze alerts across subscription
-• analyze metrics across subscription 
-• create action groups and action rules 
-• monitor for unused resources 
-• monitor spend 
-• report on spend 
-• utilize log queries in Azure Monitor 
-• view alerts in Azure Monitor 
+* • configure diagnostic settings on resources 
+* • create baseline for resources
+* • create and test alerts 
+* • analyze alerts across subscription
+* • analyze metrics across subscription 
+* • create action groups and action rules 
+* • monitor for unused resources 
+* • monitor spend 
+* • report on spend 
+* • utilize log queries in Azure Monitor 
+* • view alerts in Azure Monitor 
 
 ## Manage resource groups 
 May include but not limited to: 
-• use Azure policies for resource groups 
-• configure resource locks 
-• configure resource policies 
-• implement and set tagging on resource groups 
-• move resources across resource groups 
+* • use Azure policies for resource groups 
+* • configure resource locks 
+* • configure resource policies 
+* • implement and set tagging on resource groups 
+* • move resources across resource groups 
 • remove resource groups 
 
 ## Managed role based access control (RBAC) 
 May include but not limited to: 
-• create a custom role 
-• configure access to Azure resources by assigning roles 
-• configure management access to Azure 
-• troubleshoot RBAC 
-• implement RBAC policies 
-• assign RBAC Roles 
+* • create a custom role 
+* • configure access to Azure resources by assigning roles 
+* • configure management access to Azure 
+* • troubleshoot RBAC 
+* • implement RBAC policies 
+* • assign RBAC Roles 
 
 	# 2. Implement and manage storage (15-20%)
 Create and configure storage accounts 
