@@ -16,3 +16,4 @@ __Quota__ increases beyond the default can easily be requested via a support req
 # Tagging 
 Use tags to group billing data for supported services. For example, if you run several VMs for different teams, then you can use tags to categorize costs by cost center (HR, marketing, finance) or environment (production, pre-production, test).
 
+[Everything you need to know about resource tagging in Azure](https://sharegate.com/blog/everything-you-need-to-know-about-resource-tagging-in-azure)
