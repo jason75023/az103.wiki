@@ -5,7 +5,7 @@
 * You will see the amount of available availability sets for this subscription. If you want to increase this, select the Request Increase button on the right-hand side of the screen
 * A new blade will open, where you can create a new support request for increasing the quota of an Azure resource.
 
-__Quotas__  or Microsoft Azure limits are limitations imposed on the amount of a single Azure resource such as vCPUs or the number of virtual machines.
+__Quotas__  or __Microsoft Azure limits__ are limitations imposed on the amount of a single Azure resource such as vCPUs or the number of virtual machines.
 
 __Quotas__ are generally defined per-subscription unless managed by Azure Resource Groups, in which case they are managed per-region.
 
