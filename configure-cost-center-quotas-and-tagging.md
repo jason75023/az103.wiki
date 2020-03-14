@@ -10,3 +10,5 @@ __Quotas__  or __Microsoft Azure limits__ are limitations imposed on the amount 
 __Quotas__ are generally defined per-subscription unless managed by Azure Resource Groups, in which case they are managed per-region.
 
 __Quota__ increases beyond the default can easily be requested via a support request lodged through Azure so long as they are not already at the defined Maximum Limit, so long as the subscription is not a ‘Free Trial subscription’.
+
+[Quotas and Quota Limits ](https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits)
