@@ -12,3 +12,7 @@ __Quotas__ are generally defined per-subscription unless managed by Azure Resour
 __Quota__ increases beyond the default can easily be requested via a support request lodged through Azure so long as they are not already at the defined Maximum Limit, so long as the subscription is not a ‘Free Trial subscription’.
 
 [Quotas and Quota Limits ](https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits)
+
+# Tagging 
+Use tags to group billing data for supported services. For example, if you run several VMs for different teams, then you can use tags to categorize costs by cost center (HR, marketing, finance) or environment (production, pre-production, test).
+
