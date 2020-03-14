@@ -4,7 +4,7 @@ Welcome to the az103 wiki!
 ## Manage Azure subscriptions 
 May include but not limited to: 
 
-* assign administrator permissions 
+* assign administrator permissions [Add or change Azure subscription administrators](https://docs.microsoft.com/en-us/azure/billing/billing-add-change-azure-subscription-administrator)
 * configure cost center quotas and tagging 
 * configure policies at Azure subscription level 
 * implement Management Groups 
