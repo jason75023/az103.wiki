@@ -11,3 +11,5 @@ At the subscription level, a user may be granted Administrator rights by doing t
 * Select the ‘**Owner**’ role
 * In the ‘Select’ box either search for an existing user or input the email to send an invitation to.
 * Click Save to save the new role assignment.
+
+ [Add or change Azure subscription administrators](https://docs.microsoft.com/en-us/azure/billing/billing-add-change-azure-subscription-administrator)
