@@ -4,3 +4,9 @@
 * Select Microsoft.Compute.
 * You will see the amount of available availability sets for this subscription. If you want to increase this, select the Request Increase button on the right-hand side of the screen
 * A new blade will open, where you can create a new support request for increasing the quota of an Azure resource.
+
+**Quotas **or Microsoft Azure limits are limitations imposed on the amount of a single Azure resource such as vCPUs or the number of virtual machines.
+
+**Quotas **are generally defined per-subscription unless managed by Azure Resource Groups, in which case they are managed per-region.
+
+**Quota **increases beyond the default can easily be requested via a support request lodged through Azure so long as they are not already at the defined Maximum Limit, so long as the subscription is not a ‘Free Trial subscription’.
