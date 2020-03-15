@@ -12,7 +12,7 @@ May include but not limited to:
 
 ## Analyze resource utilization and consumption 
 May include but not limited to: 
-* configure diagnostic settings on resources 
+* [configure diagnostic settings on resources](https://github.com/jason75023/az103/wiki/configure-diagnostic-settings-on-resources) 
 * create baseline for resources
 * create and test alerts 
 * analyze alerts across subscription
