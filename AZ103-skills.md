@@ -7,7 +7,7 @@ May include but not limited to:
 * [assign administrator permissions](https://github.com/jason75023/az103/wiki/assign-administrator-permissions) 
 
 * [configure cost center quotas and tagging](https://github.com/jason75023/az103/wiki/configure-cost-center-quotas-and-tagging)
-* configure policies at Azure subscription level 
+* [configure policies at Azure subscription level](https://github.com/jason75023/az103/wiki/configure-policies-at-Azure-subscription-level) 
 * implement Management Groups 
 
 ## Analyze resource utilization and consumption 
