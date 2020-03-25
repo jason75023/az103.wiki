@@ -42,150 +42,154 @@ May include but not limited to:
 * implement RBAC policies 
 * assign RBAC Roles 
 
-	# 2. Implement and manage storage (15-20%)
-Create and configure storage accounts 
+# 2. Implement and manage storage (15-20%)
+## Create and configure storage accounts 
 May include but not limited to: 
-• configure network access to the storage account 
-• create and configure storage account 
-• generate shared access signature 
-• install and use Azure Storage Explorer 
-• manage access keys 
-• monitor activity log by using Monitor Logs 
-• implement Azure storage replication 
-• implement Azure AD Authentication 
+* configure network access to the storage account 
+* create and configure storage account 
+* generate shared access signature 
+* install and use Azure Storage Explorer 
+* manage access keys 
+* monitor activity log by using Monitor Logs 
+* implement Azure storage replication 
+* implement Azure AD Authentication 
 
-Import and export data to Azure 
+## Import and export data to Azure 
 May include but not limited to: 
-• create export from Azure job 
-• create import into Azure job 
-• use Azure Data Box 
-• configure and use Azure blob storage 
-• configure Azure content delivery network (CDN) endpoints 
-• use Azure Data Factory to transfer data to Azure 
+* create export from Azure job 
+* create import into Azure job 
+* use Azure Data Box 
+* configure and use Azure blob storage 
+* configure Azure content delivery network (CDN) endpoints 
+* use Azure Data Factory to transfer data to Azure 
 
-Configure Azure files 
+## Configure Azure files 
 May include but not limited to: 
-• create Azure file share 
-• create Azure File Sync service 
-• create Azure sync group 
-• troubleshoot Azure File Sync 
+* create Azure file share 
+* create Azure File Sync service 
+* create Azure sync group 
+* troubleshoot Azure File Sync 
 
-mplement Azure backup 
+## Implement Azure backup 
 May include but not limited to: 
-• configure and review backup reports • perform backup operation • create Recovery Services Vault • create and configure backup policy • perform a restore operation 
+* configure and review backup reports 
+* perform backup operation 
+* create Recovery Services Vault 
+* create and configure backup policy 
+* perform a restore operation 
 
-	# 3. Deploy and manage virtual machines (VMs) (15-20%) 
-Create and configure a VM for Windows and Linux 
+# 3. Deploy and manage virtual machines (VMs) (15-20%) 
+## Create and configure a VM for Windows and Linux 
 May include but not limited to: 
-• configure high availability 
-• configure monitoring, networking, storage, and virtual machine size 
-• deploy and configure scale sets 
+* configure high availability 
+* configure monitoring, networking, storage, and virtual machine size 
+* deploy and configure scale sets 
 
-Automate deployment of VMs 
+## Automate deployment of VMs 
 May include but not limited to: 
-• modify Azure Resource Manager (ARM) template 
-• configure location of new VMs 
-• configure VHD template 
-• deploy from template 
-• save a deployment as an ARM template 
-• deploy Windows and Linux VMs 
+* modify Azure Resource Manager (ARM) template 
+* configure location of new VMs 
+* configure VHD template 
+* deploy from template 
+* save a deployment as an ARM template 
+* deploy Windows and Linux VMs 
 
-Manage Azure VM 
+## Manage Azure VM 
 May include but not limited to: 
-• add data discs 
-• add network interfaces 
-• automate configuration management by using PowerShell Desired State Configuration (DSC) and VM Agent by using custom script extensions 
-• manage VM sizes 
-• move VMs from one resource group to another 
-• redeploy VMs 
-• soft delete for Azure VMs 
+* add data discs 
+* add network interfaces 
+* automate configuration management by using PowerShell Desired State Configuration (DSC) and VM Agent by using custom script extensions 
+* manage VM sizes 
+* move VMs from one resource group to another 
+* redeploy VMs 
+* soft delete for Azure VMs 
 
-Manage VM backups 
+## Manage VM backups 
 May include but not limited to: 
-• configure VM backup 
-• define backup policies 
-• implement backup policies 
-• perform VM restore 
-• Azure Site Recovery 
+* configure VM backup 
+* define backup policies 
+* implement backup policies 
+* perform VM restore 
+* Azure Site Recovery 
 
-	# 4. Configure and manage virtual networks (30-35%) 
-Create connectivity between virtual networks 
+# 4. Configure and manage virtual networks (30-35%) 
+## Create connectivity between virtual networks 
 May include but not limited to: 
-• create and configure VNET peering 
-• create and configure VNET to VNET connections 
-• verify virtual network connectivity 
-• create virtual network gateway 
+* create and configure VNET peering 
+* create and configure VNET to VNET connections 
+* verify virtual network connectivity 
+* create virtual network gateway 
 
-Implement and manage virtual networking 
+## Implement and manage virtual networking 
 May include but not limited to: 
-• configure private and public IP addresses, network routes, network interface, subnets, and virtual network 
+* configure private and public IP addresses, network routes, network interface, subnets, and virtual network 
 
-Configure name resolution 
+## Configure name resolution 
 May include but not limited to: 
-• configure Azure DNS 
-• configure custom DNS settings 
-• configure private and public DNS zones 
+* configure Azure DNS 
+* configure custom DNS settings 
+* configure private and public DNS zones 
 
-Create and configure a Network Security Group (NSG) 
+## Create and configure a Network Security Group (NSG) 
 May include but not limited to: 
-•  create security rules
-•  associate NSG to a subnet or network interface 
-•  identify required ports 
-•  evaluate effective security rules 
-•  implement Application Security Groups 
+* create security rules
+* associate NSG to a subnet or network interface 
+* identify required ports 
+* evaluate effective security rules 
+* implement Application Security Groups 
 
-Implement Azure load balancer 
+## Implement Azure load balancer 
 May include but not limited to: 
-• configure internal load balancer 
-• configure load balancing rules 
-• configure public load balancer 
-• troubleshoot load balancing 
+* configure internal load balancer 
+* configure load balancing rules 
+* configure public load balancer 
+* troubleshoot load balancing 
 
-Monitor and troubleshoot virtual networking 
+## Monitor and troubleshoot virtual networking 
 May include but not limited to: 
-• monitor on-premises connectivity 
-• use Network resource monitoring 
-• use Network Watcher 
-• troubleshoot external networking 
-• troubleshoot virtual network connectivity 
+* • monitor on-premises connectivity 
+* • use Network resource monitoring 
+* • use Network Watcher 
+* • troubleshoot external networking 
+* • troubleshoot virtual network connectivity 
 
-Integrate on premises network with Azure virtual network 
+## Integrate on premises network with Azure virtual network 
 May include but not limited to: 
-• create and configure Azure VPN Gateway 
-• create and configure site to site VPN 
-• configure Express Route 
-• verify on premises connectivity 
-• troubleshoot on premises connectivity with Azure 
-• use Azure network adapter 
+* • create and configure Azure VPN Gateway 
+* • create and configure site to site VPN 
+* • configure Express Route 
+* • verify on premises connectivity 
+* • troubleshoot on premises connectivity with Azure 
+* • use Azure network adapter 
 
-	# 5. Manage identities (15-20%) 
-Manage Azure Active Directory (AD) 
+# 5. Manage identities (15-20%) 
+## Manage Azure Active Directory (AD) 
 May include but not limited to: 
-• add custom domains 
-• Azure AD Join 
-• configure self-service password reset 
-• manage multiple directories 
+* add custom domains 
+* Azure AD Join 
+* configure self-service password reset 
+* manage multiple directories 
 
-Manage Azure AD objects (users, groups, and devices) 
+## Manage Azure AD objects (users, groups, and devices) 
 May include but not limited to: 
-• create users and groups 
-• manage user and group properties 
-• manage device settings 
-• perform bulk user updates 
-• manage guest accounts 
+* create users and groups 
+* manage user and group properties 
+* manage device settings 
+* perform bulk user updates 
+* manage guest accounts 
 
-Implement and manage hybrid identities 
+## Implement and manage hybrid identities 
 May include but not limited to: 
-• install Azure AD Connect, including password hash and pass-through synchronization 
-• use Azure AD Connect to configure federation with on-premises Active Directory Domain Services (AD DS) 
-• manage Azure AD Connect 
-• manage password sync and password writeback 
+* install Azure AD Connect, including password hash and pass-through synchronization 
+* use Azure AD Connect to configure federation with on-premises Active Directory Domain Services (AD DS) 
+* manage Azure AD Connect 
+* manage password sync and password writeback 
 
-Implement multi-factor authentication (MFA) 
+## Implement multi-factor authentication (MFA) 
 May include but not limited to: 
-• configure user accounts for MFA 
-• enable MFA by using bulk update 
-• configure fraud alerts 
-• configure bypass options 
-• configure Trusted IPs 
-• configure verification methods 
+* configure user accounts for MFA 
+* enable MFA by using bulk update 
+* configure fraud alerts 
+* configure bypass options 
+* configure Trusted IPs 
+* configure verification methods 
