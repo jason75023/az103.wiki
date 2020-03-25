@@ -1,5 +1,12 @@
 Welcome to the az103 wiki!
 
+* Manage Azure subscriptions and resources (15-20%)
+* Implement and manage storage (15-20%)
+* Deploy and manage virtual machines (VMs) (15-20%)
+* Configure and manage virtual networks (30-35%)
+* Manage identities (15-20%) 
+
+
 # 1. Manage Azure subscriptions and resources (15-20%)
 ## Manage Azure subscriptions 
 May include but not limited to: 
